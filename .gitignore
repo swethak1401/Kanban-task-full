@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Production builds
+.next/
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Database
+server/database/*.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
